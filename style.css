@@ -1,0 +1,90 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fff0f6;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #ffb3c6;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+h1 {
+  margin: 0;
+}
+section {
+  background: #fff;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px #f8bbd0;
+  max-width: 600px;
+}
+.timeline {
+  list-style: none;
+  padding: 0;
+}
+.timeline li {
+  margin-bottom: 0.7em;
+  position: relative;
+  padding-left: 1.3em;
+}
+.timeline li:before {
+  content: "♥";
+  color: #ff5c8d;
+  position: absolute;
+  left: 0;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+.gallery img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #f8bbd0;
+}
+.quiz input, .quiz button {
+  margin-top: 0.5em;
+  font-size: 1em;
+}
+.open-when button {
+  background: #ff5c8d;
+  color: #fff;
+  border: none;
+  padding: 0.6em 1em;
+  border-radius: 8px;
+  margin: 0.3em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.open-when button:hover {
+  background: #a4133c;
+}
+#open-when-letter {
+  margin-top: 1.2em;
+  background: #ffe1ed;
+  border-radius: 8px;
+  padding: 1em;
+  min-height: 1.5em;
+}
+footer {
+  text-align: center;
+  margin: 2em 0 1em 0;
+  color: #a4133c;
+}
+@media (max-width: 700px) {
+  section {
+    max-width: 96vw;
+    padding: 1em;
+  }
+  .gallery img {
+    width: 90px;
+    height: 90px;
+  }
+}
